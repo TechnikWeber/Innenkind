@@ -8,13 +8,17 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
+<p>
+  <a href="https://technikweber.github.io/Innenkind/"><b>Open in your browser</b></a> &nbsp;·&nbsp;
+  <a href="docs/CONCEPT.md"><b>Concept</b></a> &nbsp;·&nbsp;
+  <a href="https://technikweber.github.io/2026/innenkind/"><b>Blog post (German)</b></a>
+</p>
+
 A guided, self-paced session with your inner child — in the browser, in German
 and English, and private by design. It is built like therapy sessions:
 arriving, understanding, gathering resources, tracing back, a personal
 reflection, meeting the child in imagination, giving it what was missing, and
 closing with a letter and a plan for everyday life.
-
-**→ [technikweber.github.io/Innenkind](https://technikweber.github.io/Innenkind/)**
 
 > **Not therapy.** This is guided self-help drawing on established methods. It
 > does not replace psychotherapy or a diagnosis and must not be used in an acute
